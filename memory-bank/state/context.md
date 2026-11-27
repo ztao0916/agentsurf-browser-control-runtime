@@ -1,6 +1,6 @@
 # Active Context
 
-> 当前事实核对：2026-11-16
+> 当前事实核对：2026-11-27
 
 ## Current Status
 
@@ -15,9 +15,10 @@
 **当前主线：前期发行与目录收录流程已全部完成并推送（详见 `memory-bank/strategy/promotion-outreach.md`），仅被动等待外部审核合入**
 
 1. **GitHub `punkpeye/awesome-mcp-servers` PR [#19670](https://github.com/punkpeye/awesome-mcp-servers/pull/19670)**：
-   - 已补充 Glama score badge（`abbe8d2`），`check-submission` 通过，标签已切换为 **`has-emoji, valid-name, has-glama`**，等待维护者合并。
+   - 已补充 Glama score badge（`abbe8d2`），`check-submission` 通过，标签已切换为 **`has-emoji, valid-name, has-glama`**。
+   - 已响应 `glama-backlink-notice` 优先审核规则：在仓库 `README.md` 与 `README.zh-CN.md` 补充 Glama 反链徽章（`dfdaf8f`），并同步更新 PR #19670 描述说明已添加反链，等待维护者合并。
 2. **Glama (`glama.ai/mcp/servers`)**：
-   - 已认领页面并完成 Docker build + MCP introspection 配置（`["npm ci", "npm run build"]` + `["node", "dist/mcp/cli.js"]`），`Status: success` 并发布 Release `0.1.0`，`/schema` 已解锁 `Deploy`，等待 Glama 后台异步刷新 `quality` 评分索引。
+   - 已认领页面并完成 Docker build + MCP introspection 配置（`["npm ci", "npm run build"]` + `["node", "dist/mcp/cli.js"]`），`Status: success` 并发布 Release `0.1.0`，`/schema` 已解锁 `Deploy`；`quality` 评分索引已刷新为 **B**（29 tools，维护评级 B）。
 3. **`mcpservers.org`（`wong2/awesome-mcp-servers` 入口）**：
    - 已通过 `$0` 免费通道提交 `AgentSurf`，等待审核邮件。
 4. **npm 已正式上线**：`agentsurf-mcp@0.7.0` 已在 `https://registry.npmjs.org/agentsurf-mcp` 正式上线（`dist-tags.latest: 0.7.0`，`bin: agentsurf-mcp`），可直接通过 `npx -y agentsurf-mcp` 或 `npm install -g agentsurf-mcp` 安装运行。
