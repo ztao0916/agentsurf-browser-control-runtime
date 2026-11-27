@@ -5,6 +5,7 @@
 [![MCP](https://img.shields.io/badge/MCP-stdio%20%2B%20Streamable%20HTTP-2563eb)](https://modelcontextprotocol.io/)
 [![OAuth 2.0](https://img.shields.io/badge/Auth-OAuth%202.0%20%2B%20PKCE-0ea5e9)](docs/remote-gateway.md)
 [![Browser](https://img.shields.io/badge/Browser-Chrome%20%2F%20Edge%20MV3-f59e0b)](manifest.json)
+[![ztao0916/agentsurf-browser-control-runtime MCP server](https://glama.ai/mcp/servers/ztao0916/agentsurf-browser-control-runtime/badges/score.svg)](https://glama.ai/mcp/servers/ztao0916/agentsurf-browser-control-runtime)
 
 [English](README.md) | **简体中文**
 
